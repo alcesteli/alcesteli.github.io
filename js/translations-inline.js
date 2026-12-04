@@ -36,11 +36,10 @@ window.INLINE_TRANSLATIONS = {
     "about": {
       "heading": "À propos",
       "content": [
-        "Scénographe basé à Paris, formé à l'architecture, je développe une approche de l'espace à la croisée du spectacle vivant, de l'installation et du design.",
-        "Mon travail s'attache à la manière dont un espace peut produire une expérience — structurer un regard, accompagner un corps, inscrire une narration dans le temps. Nourri par une pratique régulière de l'opéra et des formes scéniques, j'aborde chaque projet comme un dispositif, où se rencontrent dramaturgie, perception et mise en situation.",
-        "Qu'il s'agisse d'un plateau, d'une vitrine ou d'un espace d'exposition, je cherche à construire des environnements à la fois lisibles et sensibles, capables de générer une présence, une tension ou un rythme. Mon approche s'appuie sur un dialogue constant entre intention et fabrication, intégrant dès la conception les questions d'échelle, de matériaux et de contraintes techniques.",
-        "Mon parcours, entre architecture et scénographie, m'amène à naviguer entre différents contextes — institutions culturelles, projets artistiques, espaces commerciaux — avec une attention particulière portée à la cohérence globale du dispositif, de l'idée à sa mise en œuvre.",
-        "Ouvert aux collaborations en scénographie — spectacle vivant, installations, vitrines et événementiel — j'interviens en tant qu'assistant ou concepteur, selon la nature et l'échelle des projets."
+        "Issu de l’architecture et de la scénographie, je développe aujourd’hui une pratique artistique principalement consacrée à la mise en scène lyrique.",
+        "Formé à l’architecture à Pékin et à Paris, puis à la scénographie, j’ai exercé plusieurs années en tant qu’architecte avant d’orienter mon parcours vers les arts de la scène. Mes expériences à l’Opéra national de Paris, au Théâtre des Champs-Élysées et à l’Odéon – Théâtre de l’Europe m’ont permis d’appréhender la création scénique à travers ses différentes dimensions artistiques, techniques et matérielles.",
+        "Ma démarche s’articule autour des relations entre la musique, l’espace, le corps et la dramaturgie. Je m’intéresse particulièrement à la manière dont la musique structure le temps scénique, transforme les relations entre les personnages et fait évoluer notre perception de l’espace. Je cherche à développer un langage scénique dans lequel les images, la lumière, les objets et les actions des interprètes participent pleinement à la construction du sens dramatique, tout en accordant une place centrale au chant.",
+        "En parallèle, je développe des projets personnels de mise en scène et d’expérimentation visuelle autour du répertoire lyrique, explorant différentes formes de représentation de l’opéra."
       ]
     },
     "contact": {
@@ -275,11 +274,10 @@ window.INLINE_TRANSLATIONS = {
     "about": {
       "heading": "About",
       "content": [
-        "Based in Paris and trained in architecture, I develop a scenographic approach at the intersection of performing arts, installation, and spatial design.",
-        "My work explores how space can produce an experience — shaping perception, guiding the body, and embedding a narrative in time. Informed by an ongoing engagement with opera and stage practices, I approach each project as a spatial device, where dramaturgy, perception, and staging converge.",
-        "Whether designing for a stage, a window display, or an exhibition space, I aim to create environments that are both clear and evocative, capable of generating presence, tension, and rhythm. My process involves a constant dialogue between concept and fabrication, integrating questions of scale, materials, and technical constraints from the early stages of design.",
-        "With a background bridging architecture and scenography, I work across a range of contexts — cultural institutions, artistic projects, and commercial environments — with a strong focus on the overall coherence of each project, from initial idea to final realization.",
-        "Open to collaborations in scenography — including performing arts, installations, window displays, and events — I contribute as an assistant or designer, depending on the scope and nature of the project."
+        "With a background in architecture and scenography, I am now developing an artistic practice focused primarily on opera directing.",
+        "Trained in architecture in Beijing and Paris, and subsequently in scenography, I worked for several years as an architect before turning to the performing arts. My experiences at the Opéra national de Paris, the Théâtre des Champs-Élysées and the Odéon – Théâtre de l’Europe have given me an understanding of stage creation across its artistic, technical and material dimensions.",
+        "My approach centres on the relationships between music, space, the body and dramaturgy. I am particularly interested in how music structures time on stage, transforms relationships between characters and shifts our perception of space. I seek to develop a theatrical language in which images, light, objects and the performers’ actions contribute fully to the construction of dramatic meaning, while giving singing a central place.",
+        "Alongside this, I develop independent directing projects and visual experiments drawing on the operatic repertoire, exploring different ways of staging opera."
       ]
     },
     "contact": {
